@@ -122,7 +122,7 @@ def main():
 
     redo = TaskManager()
 
-    redo.load_tasks('to_do')
+    redo.load_tasks('to_do.json')
 
     while is_running:
         print("1. Add a task")
@@ -152,7 +152,7 @@ def main():
         elif my_choice == '7':
             redo.filter_tasks()
         elif my_choice == '8':
-            redo.save_tasks('to_do')
+            redo.save_tasks('to_do.json')
         elif my_choice == '9':
             is_running = False
         else:
