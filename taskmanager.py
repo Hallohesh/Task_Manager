@@ -75,8 +75,8 @@ class TaskManager:
                         'completed_status':task.comp_status,
                         'category':task.category
                         })
-            with open(file, 'w', encoding="utf-8") as f:
-                json.dump(lm, f, indent=4)
+       with open(file, 'w', encoding="utf-8") as f:
+        json.dump(lm, f, indent=4)
 
     def load_tasks(self, file):
         with open(file, 'r', encoding='utf-8') as f:
